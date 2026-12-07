@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 🤖 currently diving into the a.i. space :')
 
-⭐️ always down to talk, learn something new, or just connect — don’t hesitate to reach out! :D
+⭐️ always opened to connect and learn — please do not hesitate to reach out! :D
 
 ```json
 {
